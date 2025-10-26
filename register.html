@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register | Online Course</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Course Registration</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="container">
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="course">Select Course</label>
+      <select id="course" name="course">
+        <option>Web Development</option>
+        <option>Python Programming</option>
+        <option>UI/UX Design</option>
+      </select>
+
+      <label for="comments">Additional Notes</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+  <footer>
+    <p>&copy; 2025 Online Courses</p>
+  </footer>
+</body>
+</html>

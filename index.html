@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Course Registration</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">SimpleLearn</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle">&#9776;</div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Advance Your Career</h1>
+      <p>Discover courses from Python to AI Agents, Data Science & more.</p><br><br>
+      <a href="#courses" class="btn-primary">Explore Courses</a>
+    </div>
+    <lottie-player src="https://assets3.lottiefiles.com/packages/lf20_UJNc2t.json"
+                   background="transparent" speed="1" style="width:300px;" loop autoplay>
+    </lottie-player>
+  </section>
+
+  <section id="about" class="info-section">
+    <h2>About Us</h2>
+    <p>Hi, I’m Kotesh – your guide to learning in a simple, clear, and easy-to-understand way.
+
+        believe learning should never feel complicated or overwhelming. That’s why I focus on breaking down complex topics into simple steps, using real-life examples, and making every lesson enjoyable.
+
+        Whether you’re just starting out or looking to improve your skills, my goal is to help you learn faster, understand better, and apply your knowledge with confidence.
+
+        Here, you’ll find courses designed to be practical, engaging, and beginner-friendly, so you can learn at your own pace and see real results.</p><br><br>
+
+    <strong>Let’s make learning easy – together!</strong>
+
+  </section>
+
+  <section id="courses" class="courses-grid">
+    <h2>Our Courses</h2>
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Python</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Java</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="course-card">
+        <h3>C Language</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Fullstack Devalepment</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Ai Agents</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Data Analyst</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="course-card">
+        <h3>Data Scientist</h3>
+        <p>Intro to programming, data manipulation, and beyond.</p>
+        <button class="btn-card">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="form-section">
+    <h2>Register Now</h2>
+    <form id="regForm">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <select name="course" required>
+        <option value="">Select a Course</option>
+        <option>Python</option><option>C Programming</option><option>Java</option>
+        <option>Fullstack Development</option><option>Java with DSA</option>
+        <option>SQL</option><option>MongoDB</option><option>AI Agents</option>
+        <option>Data Analyst</option><option>Data Scientist</option>
+      </select>
+      <button type="submit" class="btn-primary">Submit</button>
+    </form>
+    <div id="feedback"></div>
+  </section>
+
+  <section id="contact" class="info-section">
+    <h2>Contact Us</h2>
+    <p>Have any questions? Email us at koteshch121@gmail.com</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
